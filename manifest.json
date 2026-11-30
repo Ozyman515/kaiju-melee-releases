@@ -1,8 +1,8 @@
 {
- "build": 63,
- "version": "0.35.1",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-63.pck",
- "pck_sha256": "359731636fe0d8378d1f8d3ee5472fbfd6ff36d7aac2b9a5d32a684b1c0aff99",
- "pck_size": 42541508,
- "notes": "Russian mecha: his wings are now dorsal plates running down his back and tail, and his beam is a solid red laser"
+ "build": 64,
+ "version": "0.35.2",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-64.pck",
+ "pck_sha256": "fceb63c696f6874183882e56305fdb4a5994acb2d0fb895408530e828d44f781",
+ "pck_size": 42542100,
+ "notes": "Russian mecha: jet wings back (smaller), small wings along the tail, shiny black parts and black claws"
 }

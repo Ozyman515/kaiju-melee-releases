@@ -1,8 +1,8 @@
 {
- "build": 64,
- "version": "0.35.2",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-64.pck",
- "pck_sha256": "fceb63c696f6874183882e56305fdb4a5994acb2d0fb895408530e828d44f781",
- "pck_size": 42542100,
- "notes": "Russian mecha: jet wings back (smaller), small wings along the tail, shiny black parts and black claws"
+ "build": 65,
+ "version": "0.35.3",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-65.pck",
+ "pck_sha256": "900813c47fec3603c174858b20189e3d4ba3d46b533ad39fa7588102fafe6e17",
+ "pck_size": 42542772,
+ "notes": "Russian mecha: red visor, shiny black parts"
 }

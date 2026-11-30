@@ -1,8 +1,8 @@
 {
- "build": 61,
- "version": "0.34.1",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-61.pck",
- "pck_sha256": "37b438db2eacdeb1c5dad5e6b2a0c7ba8c9a2dedc5962af4ec0d3cc6832cc981",
- "pck_size": 42527660,
- "notes": "v0.34.1: trophies render at full resolution, you can turn them yourself (right stick, Q/E and R/F, or drag with the mouse; wheel zooms), and colossi stand upright. The trophy room replaces the monster viewer on the title screen."
+ "build": 62,
+ "version": "0.35.0",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-62.pck",
+ "pck_sha256": "71ebb001aa90ba3ada6868e05493103e67cff7b5c68fe5c9015f5805e89f423d",
+ "pck_size": 42540004,
+ "notes": "V8 Dragon is back as a titan (lowrider rework with wheel feet) with his motorcycle wyvern ally; new kaiju: the Russian mecha with the EKIP ally"
 }

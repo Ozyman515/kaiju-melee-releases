@@ -1,8 +1,8 @@
 {
- "build": 62,
- "version": "0.35.0",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-62.pck",
- "pck_sha256": "71ebb001aa90ba3ada6868e05493103e67cff7b5c68fe5c9015f5805e89f423d",
- "pck_size": 42540004,
- "notes": "V8 Dragon is back as a titan (lowrider rework with wheel feet) with his motorcycle wyvern ally; new kaiju: the Russian mecha with the EKIP ally"
+ "build": 63,
+ "version": "0.35.1",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-63.pck",
+ "pck_sha256": "359731636fe0d8378d1f8d3ee5472fbfd6ff36d7aac2b9a5d32a684b1c0aff99",
+ "pck_size": 42541508,
+ "notes": "Russian mecha: his wings are now dorsal plates running down his back and tail, and his beam is a solid red laser"
 }

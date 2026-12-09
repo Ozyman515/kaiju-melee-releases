@@ -1,8 +1,8 @@
 {
- "build": 66,
- "version": "0.36.0",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-66.pck",
- "pck_sha256": "000e212e5b3819f252707537999bbbcad012988643c14ee2fab982a8b05fb3f9",
- "pck_size": 42549924,
- "notes": "New DEBUG page on the title and pause menus: tune damage, speeds, burns, slowdowns and more yourself"
+ "build": 67,
+ "version": "0.37.0",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-67.pck",
+ "pck_sha256": "e9a3a0980760bb627b56af6d8dee2fe4a361e34c2ab026918cc965a794fe16eb",
+ "pck_size": 42557664,
+ "notes": "Partner test: press D-pad up (or Y / minus on keyboard) to call a small Banira partner. The D-pad no longer moves your monster."
 }

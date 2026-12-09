@@ -1,8 +1,8 @@
 {
- "build": 67,
- "version": "0.37.0",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-67.pck",
- "pck_sha256": "e9a3a0980760bb627b56af6d8dee2fe4a361e34c2ab026918cc965a794fe16eb",
- "pck_size": 42557664,
- "notes": "Partner test: press D-pad up (or Y / minus on keyboard) to call a small Banira partner. The D-pad no longer moves your monster."
+ "build": 68,
+ "version": "0.38.0",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-68.pck",
+ "pck_sha256": "9a4cadba7d509bdce38000eb4f9697ce248ce9f268f60cc8777b7903bc923ad3",
+ "pck_size": 42556224,
+ "notes": "Partners: Banira Jr. and Gabunior, chosen after your monster. Banira's and King Gaboon's alt forms now wear their kids' colours."
 }

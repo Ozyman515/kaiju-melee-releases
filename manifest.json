@@ -1,8 +1,8 @@
 {
- "build": 68,
- "version": "0.38.0",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-68.pck",
- "pck_sha256": "9a4cadba7d509bdce38000eb4f9697ce248ce9f268f60cc8777b7903bc923ad3",
- "pck_size": 42556224,
- "notes": "Partners: Banira Jr. and Gabunior, chosen after your monster. Banira's and King Gaboon's alt forms now wear their kids' colours."
+ "build": 69,
+ "version": "0.38.1",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-69.pck",
+ "pck_sha256": "e125f594c26b8cae8e31e41847fd3702e4324a39b76f1f7be96d2864dae14a0b",
+ "pck_size": 42556368,
+ "notes": "Banira Jr. has grey eyes now; Gabunior's beard and face are faded like the art"
 }

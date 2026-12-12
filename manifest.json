@@ -1,8 +1,8 @@
 {
- "build": 73,
- "version": "0.40.2",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-73.pck",
- "pck_sha256": "c979813a32ab7d6782fc944c70e52a0625b0ca2780f8ceac3a71993f7e330a3c",
- "pck_size": 42708164,
- "notes": "v0.40.2: Woolly Pachyrhinosaurus's frill spirals are now mirrored, both ending away from the head."
+ "build": 74,
+ "version": "0.40.3",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-74.pck",
+ "pck_sha256": "28970500a6acff51cc88f4495048cec6d861c2570308e1da0bb475fd1656aa01",
+ "pck_size": 42708596,
+ "notes": "v0.40.3: Woolly Pachyrhinosaurus's frill marks now follow the actual design: a big arch with a small arch inside it, open at the bottom."
 }

@@ -1,8 +1,8 @@
 {
- "build": 69,
- "version": "0.38.1",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-69.pck",
- "pck_sha256": "e125f594c26b8cae8e31e41847fd3702e4324a39b76f1f7be96d2864dae14a0b",
- "pck_size": 42556368,
- "notes": "Banira Jr. has grey eyes now; Gabunior's beard and face are faded like the art"
+ "build": 70,
+ "version": "0.39.0",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-70.pck",
+ "pck_sha256": "4ae2eac120471d185edbf0ba149a92a2e6184d679e43646ec60b056d9cb32faf",
+ "pck_size": 42706324,
+ "notes": "New titan: the woolly pachyrhinosaurus. Walks on all fours, rears up to punch and grab, headbutts and tail swipes."
 }

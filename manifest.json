@@ -1,8 +1,8 @@
 {
- "build": 71,
- "version": "0.40.0",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-71.pck",
- "pck_sha256": "603fe8c0d20ea6ed47b95304abb9f001299e9585e565e57007366f64cf2f35c7",
- "pck_size": 42707460,
- "notes": "v0.40.0: Woolly Pachyrhinosaurus is now the first BEHEMOTH (on all fours, rears up to fight), bigger, breathes a lava stream. Fix: a partner's beam no longer stays on screen after the round."
+ "build": 72,
+ "version": "0.40.1",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-72.pck",
+ "pck_sha256": "8149d060c5be9434251f7bb37526fe84f374c19001a89527563ddd33eddfad0c",
+ "pck_size": 42708116,
+ "notes": "v0.40.1: The behemoth (Woolly Pachyrhinosaurus) now stands and walks on all fours. Combo: headbutt, reared punch, tail swipe. Jump slam lands head first. Shorter cheek horns, set back and out to the sides."
 }

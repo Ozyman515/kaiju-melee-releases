@@ -1,8 +1,8 @@
 {
- "build": 74,
- "version": "0.40.3",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-74.pck",
- "pck_sha256": "28970500a6acff51cc88f4495048cec6d861c2570308e1da0bb475fd1656aa01",
- "pck_size": 42708596,
- "notes": "v0.40.3: Woolly Pachyrhinosaurus's frill marks now follow the actual design: a big arch with a small arch inside it, open at the bottom."
+ "build": 75,
+ "version": "0.41.0",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-75.pck",
+ "pck_sha256": "64f47e3a586235c4f07e5bb3fa608bd947393c538388bdc4bb950e1bdedef4df",
+ "pck_size": 42719552,
+ "notes": "v0.41.0: New kaiju: the Atlantean turtle (name to come), with a clear crystal shell edged in gold and his glowing power core showing in his chest. Breathes a blue lightning beam that leaves them shocked."
 }

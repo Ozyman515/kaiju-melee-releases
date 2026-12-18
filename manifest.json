@@ -1,8 +1,8 @@
 {
- "build": 76,
- "version": "0.42.0",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-76.pck",
- "pck_sha256": "662afaeac1de6d39bf2ca7eadd94193f9e17799f0244ad13cf861e98ff24c526",
- "pck_size": 42721728,
- "notes": "v0.42.0: The behemoth is now on all fours everywhere (select screen, standing, walking, jump slam, headbutts, block, roar, beam charge and breath); he rears up only for the punch, the tail swipe and grabs/throws. Monster heights now go by the top of the head only: horns, crests and back parts never count (the mecha, Hylon, BB-61, Subator and others are taller). Atlantean turtle: wedge-shaped head, body fills the shell."
+ "build": 77,
+ "version": "0.43.0",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-77.pck",
+ "pck_sha256": "eaa9604a2b85a17e68ad2566531690c43467c529ea41affe473163042b770b70",
+ "pck_size": 42731868,
+ "notes": "v0.43.0: New class, MEGAVOLANT (giant flyers): they hover on flapping wings, bobbing with each beat. They're titan-sized with their heads up at gargantuan height, and fight with bites, kicks, a tail-spin finisher, a flying double kick and a front-flip tail slam. Their fireball is 20% smaller and weaker; they move and charge 20% faster. The first one is the blue dragon (name to come)."
 }

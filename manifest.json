@@ -1,8 +1,8 @@
 {
- "build": 77,
- "version": "0.43.0",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-77.pck",
- "pck_sha256": "eaa9604a2b85a17e68ad2566531690c43467c529ea41affe473163042b770b70",
- "pck_size": 42731868,
- "notes": "v0.43.0: New class, MEGAVOLANT (giant flyers): they hover on flapping wings, bobbing with each beat. They're titan-sized with their heads up at gargantuan height, and fight with bites, kicks, a tail-spin finisher, a flying double kick and a front-flip tail slam. Their fireball is 20% smaller and weaker; they move and charge 20% faster. The first one is the blue dragon (name to come)."
+ "build": 78,
+ "version": "0.43.1",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-78.pck",
+ "pck_sha256": "e994f1c405738b7343ce99a3be8173e561b2dd461cff986c7a00946e4e185a4f",
+ "pck_size": 42732060,
+ "notes": "v0.43.1: Megavolants now move at titan speed; their fireball flies 20% faster instead. The blue dragon has his two front horns."
 }

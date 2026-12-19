@@ -1,8 +1,8 @@
 {
- "build": 78,
- "version": "0.43.1",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-78.pck",
- "pck_sha256": "e994f1c405738b7343ce99a3be8173e561b2dd461cff986c7a00946e4e185a4f",
- "pck_size": 42732060,
- "notes": "v0.43.1: Megavolants now move at titan speed; their fireball flies 20% faster instead. The blue dragon has his two front horns."
+ "build": 79,
+ "version": "0.43.2",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-79.pck",
+ "pck_sha256": "42bdc7365074b6793784d5ca8780e0276e344d4dca4744dec659176cc4c4afa8",
+ "pck_size": 42732108,
+ "notes": "v0.43.2: The blue dragon's front horns now sit on top of his brows and sweep forward."
 }

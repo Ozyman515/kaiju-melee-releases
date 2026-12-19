@@ -1,8 +1,8 @@
 {
- "build": 79,
- "version": "0.43.2",
- "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-79.pck",
- "pck_sha256": "42bdc7365074b6793784d5ca8780e0276e344d4dca4744dec659176cc4c4afa8",
- "pck_size": 42732108,
- "notes": "v0.43.2: The blue dragon's front horns now sit on top of his brows and sweep forward."
+ "build": 80,
+ "version": "0.43.3",
+ "pck_url": "https://raw.githubusercontent.com/Ozyman515/kaiju-melee-releases/main/builds/game-80.pck",
+ "pck_sha256": "8cabcf307b3e338384308cce9e23cd24ca090c63daf0292909ba644abb6c4889",
+ "pck_size": 42739080,
+ "notes": "v0.43.3: The blue dragon's front horns are 50% shorter. New FEEDBACK page on the title menu (sending switches on in a later update)."
 }
